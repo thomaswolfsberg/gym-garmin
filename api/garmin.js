@@ -13,7 +13,7 @@ const paths = (date, prev) => ({
   hrv_dagen_foer: `/hrv-service/hrv/${prev}`,
   soevn_dato: `/sleep-service/sleep/dailySleep?date=${date}`,
   soevn_dagen_foer: `/sleep-service/sleep/dailySleep?date=${prev}`,
-  body_battery: `/wellness-service/wellness/bodyBattery/reports/daily?startDate=${prev}&endDate=${date}`,
+  body_battery: `/wellness-service/wellness/bodyBattery/reports/daily?startDate=${prev}&endDate=${date}&chunks=96`,
   aktiviteter: `/activitylist-service/activities/search/activities?start=0&limit=20&startDate=${prev}&endDate=${date}`
 });
 
